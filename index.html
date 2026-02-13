@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Mohammad Chusaini</title>
+    
+    <!-- Tailwind CSS (Framework Desain) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons (Ikon) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Animasi Float untuk kartu dekorasi */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-5">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-bold text-emerald-700 flex items-center gap-2">
+                <i data-lucide="leaf" class="w-6 h-6"></i>
+                <span>Chusaini<span class="text-slate-600">.Portofolio</span></span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-sm font-medium hover:text-emerald-600 transition-colors uppercase tracking-wider">Home</a>
+                <a href="#about" class="text-sm font-medium hover:text-emerald-600 transition-colors uppercase tracking-wider">About</a>
+                <a href="#projects" class="text-sm font-medium hover:text-emerald-600 transition-colors uppercase tracking-wider">Projects</a>
+                <a href="#contact" class="text-sm font-medium hover:text-emerald-600 transition-colors uppercase tracking-wider">Contact</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="flex flex-col p-4 space-y-4">
+                <a href="#home" class="text-left font-medium text-slate-600 hover:text-emerald-600 mobile-link">Home</a>
+                <a href="#about" class="text-left font-medium text-slate-600 hover:text-emerald-600 mobile-link">About</a>
+                <a href="#projects" class="text-left font-medium text-slate-600 hover:text-emerald-600 mobile-link">Projects</a>
+                <a href="#contact" class="text-left font-medium text-slate-600 hover:text-emerald-600 mobile-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Element -->
+        <div class="absolute top-0 right-0 -z-10 opacity-10 transform translate-x-1/3 -translate-y-1/4">
+            <svg width="600" height="600" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#10B981" d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,81.6,-46.6C91.4,-34.1,98.2,-19.2,95.8,-5.2C93.4,8.9,81.8,22.2,70.6,33.6C59.4,45,48.6,54.6,36.6,62.3C24.6,70,11.4,75.9,-1.2,78C-13.8,80.1,-26.6,78.4,-38.1,71.8C-49.6,65.2,-59.8,53.7,-68.3,40.8C-76.8,27.9,-83.6,13.6,-82.5,0.6C-81.4,-12.3,-72.3,-24,-62.4,-34.2C-52.5,-44.4,-41.8,-53.1,-30.3,-61.8C-18.8,-70.5,-6.4,-79.2,4.8,-87.5L16,-95.8Z" transform="translate(100 100)" />
+            </svg>
+        </div>
+
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 space-y-6">
+                    <div class="inline-block px-4 py-1 bg-emerald-100 text-emerald-700 rounded-full text-sm font-semibold tracking-wide">
+                        Future Engineer & Eco-Innovator
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight text-slate-900">
+                        Halo, Saya <br/>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
+                            Mohammad Chusaini
+                        </span>
+                    </h1>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Mahasiswa Teknologi Rekayasa Mesin Industri Perkebunan Politeknik LPP Yogyakarta. Menggabungkan rekayasa teknik dengan visi keberlanjutan untuk masa depan logistik dan lingkungan.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#projects" class="px-8 py-3 bg-emerald-600 text-white rounded-lg font-medium hover:bg-emerald-700 transition shadow-lg shadow-emerald-200 flex items-center gap-2">
+                            Lihat Karya <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#contact" class="px-8 py-3 border border-slate-300 text-slate-700 rounded-lg font-medium hover:bg-white hover:shadow-md transition bg-white/50">
+                            Hubungi Saya
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-1/2 flex justify-center relative">
+                    <!-- Profile Image -->
+                    <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-200 transform rotate-3 hover:rotate-0 transition duration-500 group">
+                        <!-- ERROR HANDLING IMAGE: Jika fotoku.jpeg tidak ada, pakai placeholder -->
+                        <img 
+                            src="fotoku.jpeg" 
+                            alt="Mohammad Chusaini" 
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Mohammad+Chusaini&background=10B981&color=fff&size=400';"
+                        />
+                        <div class="absolute inset-0 bg-emerald-900/10 group-hover:bg-transparent transition-colors"></div>
+                    </div>
+                    
+                    <!-- Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-xl border-l-4 border-emerald-500 animate-float">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="leaf" class="text-emerald-500"></i>
+                            <div>
+                                <p class="text-xs text-slate-500">Fokus</p>
+                                <p class="font-bold text-slate-800">Dekarbonisasi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16">
+                
+                <!-- Personal Info -->
+                <div class="w-full md:w-1/3">
+                    <h2 class="text-3xl font-bold mb-8 text-slate-900 border-b-4 border-emerald-500 inline-block pb-2">Tentang Saya</h2>
+                    <div class="bg-slate-50 p-6 rounded-2xl space-y-4 border border-slate-100">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-emerald-600 mt-1"></i>
+                            <div>
+                                <p class="text-sm text-slate-500">Lahir</p>
+                                <p class="font-medium">Blora, 22 Maret 2007</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="book-open" class="w-5 h-5 text-emerald-600 mt-1"></i>
+                            <div>
+                                <p class="text-sm text-slate-500">Pendidikan</p>
+                                <p class="font-medium">Politeknik LPP Yogyakarta</p>
+                                <p class="text-sm text-slate-600">Teknologi Rekayasa Mesin Industri Perkebunan</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="leaf" class="w-5 h-5 text-emerald-600 mt-1"></i>
+                            <div>
+                                <p class="text-sm text-slate-500">Minat</p>
+                                <p class="font-medium">Sustainable Tech, Logistik, Organisasi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Narrative & Focus -->
+                <div class="w-full md:w-2/3">
+                    <p class="text-lg text-slate-600 leading-relaxed mb-8">
+                        Mahasiswa Teknologi Rekayasa Mesin Industri Perkebunan yang berdedikasi dengan ketertarikan mendalam pada teknologi berkelanjutan dan dekarbonisasi, khususnya di sektor logistik. Aktif dalam organisasi dan pengembangan inovasi berbasis IoT untuk solusi lingkungan. Saya percaya bahwa teknik mesin modern harus berjalan beriringan dengan pelestarian lingkungan. Melalui studi dan proyek saya, saya berusaha menciptakan solusi nyata untuk target <span class="font-semibold text-emerald-600">Net Zero Emission</span>.
+                    </p>
+
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i data-lucide="zap" class="w-5 h-5 text-yellow-500"></i> Fokus & Kegiatan Saat Ini
+                    </h3>
+                    
+                    <div class="grid gap-6 md:grid-cols-2">
+                        <!-- Item 1 -->
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 hover:bg-emerald-50 transition border border-slate-100">
+                            <div class="p-3 bg-white rounded-lg shadow-sm text-emerald-600">
+                                <i data-lucide="award" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800">Kompetisi Inovasi Nasional</h4>
+                                <p class="text-sm text-slate-600 mt-1">Penyusunan karya tulis inovasi pemuda.</p>
+                            </div>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 hover:bg-emerald-50 transition border border-slate-100">
+                            <div class="p-3 bg-white rounded-lg shadow-sm text-emerald-600">
+                                <i data-lucide="zap" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-800">Dekarbonisasi Logistik</h4>
+                                <p class="text-sm text-slate-600 mt-1">Riset mendalam mengenai efisiensi energi logistik.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Karya & Inovasi</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">
+                    Kumpulan proyek yang telah saya kerjakan, mulai dari perangkat keras (hardware), kimia terapan, hingga karya tulis ilmiah.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-emerald-100 rounded-xl text-emerald-600">
+                            <i data-lucide="leaf" class="w-6 h-6 text-green-500"></i>
+                        </div>
+                        <span class="px-3 py-1 text-xs font-medium uppercase tracking-wider bg-slate-100 text-slate-600 rounded-full">Teknologi & Lingkungan</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition-colors">Sistem Hidroponik IoT & Air Limbah</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6 flex-1">
+                        Pengembangan sistem hidroponik cerdas yang memanfaatkan air limbah terolah, terintegrasi dengan IoT untuk monitoring nutrisi otomatis.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#IoT</span>
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Sustainability</span>
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Smart Farming</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-emerald-100 rounded-xl text-emerald-600">
+                            <i data-lucide="cpu" class="w-6 h-6 text-blue-500"></i>
+                        </div>
+                        <span class="px-3 py-1 text-xs font-medium uppercase tracking-wider bg-slate-100 text-slate-600 rounded-full">Hardware</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition-colors">Penyiram Tanaman Otomatis</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6 flex-1">
+                        Prototipe penyiram tanaman otomatis menggunakan mikrokontroler Arduino Uno dan sensor kelembapan tanah untuk efisiensi air.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Arduino</span>
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Automation</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-emerald-100 rounded-xl text-emerald-600">
+                            <i data-lucide="droplets" class="w-6 h-6 text-cyan-500"></i>
+                        </div>
+                        <span class="px-3 py-1 text-xs font-medium uppercase tracking-wider bg-slate-100 text-slate-600 rounded-full">Budidaya</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition-colors">Inovasi Fil Silver (Lele)</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6 flex-1">
+                        Formulasi cairan khusus untuk menstabilkan kadar pH air dan kandungan mineral guna mengoptimalkan budidaya ikan lele.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Kimia Terapan</span>
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Inovasi</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-emerald-100 rounded-xl text-emerald-600">
+                            <i data-lucide="book-open" class="w-6 h-6 text-amber-500"></i>
+                        </div>
+                        <span class="px-3 py-1 text-xs font-medium uppercase tracking-wider bg-slate-100 text-slate-600 rounded-full">Karya Tulis Ilmiah</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-emerald-600 transition-colors">Strategi NZE 2060</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6 flex-1">
+                        Abstrak solusi komprehensif dalam merencanakan target Net Zero Emission (NZE) Indonesia tahun 2060, fokus pada sektor industri.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mt-auto">
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Research</span>
+                        <span class="text-xs px-2 py-1 bg-slate-50 border border-slate-200 rounded text-slate-500">#Decarbonization</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-emerald-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">Mari Berkolaborasi</h2>
+                    <p class="text-emerald-100 text-lg mb-8 leading-relaxed">
+                        Saya selalu terbuka untuk diskusi mengenai teknologi hijau, proyek inovasi, atau kesempatan magang dan kerjasama organisasi.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <!-- Email -->
+                        <a href="mailto:muhammadhusaeni1105@gmail.com" class="flex items-center gap-4 p-4 bg-white/10 rounded-xl hover:bg-white/20 transition backdrop-blur-sm">
+                            <i data-lucide="mail" class="w-6 h-6 text-emerald-300"></i>
+                            <div>
+                                <p class="text-sm text-emerald-200">Email</p>
+                                <p class="font-medium">muhammadhusaeni1105@gmail.com</p>
+                            </div>
+                        </a>
+                        
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/6285810822399" target="_blank" class="flex items-center gap-4 p-4 bg-white/10 rounded-xl hover:bg-white/20 transition backdrop-blur-sm">
+                            <i data-lucide="phone" class="w-6 h-6 text-emerald-300"></i>
+                            <div>
+                                <p class="text-sm text-emerald-200">WhatsApp</p>
+                                <p class="font-medium">085810822399</p>
+                            </div>
+                        </a>
+
+                        <!-- Location -->
+                        <div class="flex items-center gap-4 p-4 bg-white/10 rounded-xl backdrop-blur-sm">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-emerald-300"></i>
+                            <div>
+                                <p class="text-sm text-emerald-200">Lokasi</p>
+                                <p class="font-medium">Yogyakarta, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2 w-full bg-white text-slate-800 p-8 rounded-2xl shadow-2xl">
+                    <h3 class="text-xl font-bold mb-6">Kirim Pesan</h3>
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('Fitur ini hanyalah demo. Silakan hubungi via Email/WhatsApp.');">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Nama</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition" placeholder="Nama Anda" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition" placeholder="email@contoh.com" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">Pesan</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition" placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button class="w-full py-3 bg-emerald-600 text-white font-bold rounded-lg hover:bg-emerald-700 transition shadow-lg">
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-400/60 py-8">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>© 2024 Mohammad Chusaini. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="https://instagram.com/c_sainiii" target="_blank" class="hover:text-white transition flex items-center gap-2">
+                    <i data-lucide="instagram" class="w-5 h-5"></i> <span class="text-sm">@c_sainiii</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const links = document.querySelectorAll('.mobile-link');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/90', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                navbar.classList.remove('py-5', 'bg-transparent');
+            } else {
+                navbar.classList.remove('bg-white/90', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                navbar.classList.add('py-5', 'bg-transparent');
+            }
+        });
+    </script>
+</body>
+</html>
